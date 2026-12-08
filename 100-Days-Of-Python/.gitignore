@@ -2,3 +2,5 @@
 ../.DS_Store
 ../../.DS_Store
 ../../../.DS_Storechrome_profile/
+.env
+**/.env
