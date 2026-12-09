@@ -4,3 +4,5 @@
 ../../../.DS_Storechrome_profile/
 .env
 **/.env
+../../.env
+../.env
